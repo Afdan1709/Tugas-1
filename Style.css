@@ -1,0 +1,268 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.section {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #2575fc;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Styling untuk contoh position */
+.position-demo {
+    position: relative;
+    height: 300px;
+    background-color: #f0f4ff;
+    border: 2px dashed #6a11cb;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: auto;
+}
+
+.box {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.static {
+    position: static;
+    background-color: #36d1dc;
+}
+
+.relative {
+    position: relative;
+    background-color: #ff5f6d;
+    top: 20px;
+    left: 30px;
+}
+
+.absolute {
+    position: absolute;
+    background-color: #4ca1af;
+    top: 40px;
+    right: 20px;
+}
+
+.fixed {
+    position: fixed;
+    background-color: #ff9966;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.sticky {
+    position: sticky;
+    background-color: #6a11cb;
+    top: 10px;
+    z-index: 100;
+}
+
+.placeholder {
+    height: 800px;
+    background: linear-gradient(transparent, #f0f4ff);
+    border: 1px dashed #ccc;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+
+.display-demo {
+    margin: 15px 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: 4px solid #2575fc;
+}
+
+.display-container {
+    border: 2px solid #eee;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.block-demo div {
+    background-color: #36d1dc;
+    color: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+}
+
+.inline-demo span {
+    background-color: #ff5f6d;
+    color: white;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border-radius: 4px;
+}
+
+.inline-block-demo span {
+    display: inline-block;
+    background-color: #4ca1af;
+    color: white;
+    padding: 10px 15px;
+    margin: 5px;
+    width: 100px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.flex-demo {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.flex-demo div {
+    background-color: #ff9966;
+    color: white;
+    padding: 15px;
+    border-radius: 4px;
+    flex: 1;
+    min-width: 80px;
+    text-align: center;
+}
+
+.grid-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.grid-demo div {
+    background-color: #6a11cb;
+    color: white;
+    padding: 15px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.none-demo div {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+}
+
+.hidden {
+    display: none;
+}
+
+.visibility-hidden {
+    visibility: hidden;
+}
+
+
+.table-demo {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+.table-row {
+    display: table-row;
+}
+
+.table-cell {
+    display: table-cell;
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+    background-color: #f0f4ff;
+}
+
+
+.toggle-btn {
+    background-color: #2575fc;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px 0;
+    transition: background-color 0.3s;
+}
+
+.toggle-btn:hover {
+    background-color: #1c5dc1;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-demo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
